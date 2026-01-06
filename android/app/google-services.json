@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "352007882182",
+    "project_id": "my-etp-fd2d5",
+    "storage_bucket": "my-etp-fd2d5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:352007882182:android:cea587df8d82a340ca1ec7",
+        "android_client_info": {
+          "package_name": "com.bfm.etp.etp_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5SyNa0iWpF7xwbPlTPk3lH3WKe_DTzLM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
